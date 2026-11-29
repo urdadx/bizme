@@ -27,21 +27,21 @@ export function Setup() {
             step={1}
             title="Create your site"
             description="Create a new site in Bizme with your website name and URL"
-            sceneClassName="setup-scene-sky"
+            sceneClassName="setup-scene-pink"
             scene={<CreateSiteScene />}
           />
           <SetupStep
             step={2}
             title="Install Bizme"
             description="Copy and paste a single script tag into your website."
-            sceneClassName="setup-scene-sunset"
+            sceneClassName="setup-scene-aqua"
             scene={<InstallScene />}
           />
           <SetupStep
             step={3}
             title="Start engaging"
             description="Your comment section is now live. Your audience can engage with you."
-            sceneClassName="setup-scene-meadow"
+            sceneClassName="setup-scene-mint"
             scene={<EngageScene />}
           />
         </div>
@@ -71,7 +71,7 @@ function SetupStep({
       <CardContent className="rounded-lg border bg-white p-3">
         <div
           className={cn(
-            "setup-grain relative flex h-48 items-end justify-center overflow-hidden rounded-lg px-4 pb-4 ring-1 ring-inset ring-black/5",
+            "relative flex h-48 items-end justify-center overflow-hidden rounded-lg px-4 pb-4 ring-1 ring-inset ring-black/5",
             sceneClassName,
           )}
         >
@@ -90,7 +90,7 @@ function SetupStep({
 function CreateSiteScene() {
   return (
     <>
-      <div className="relative z-1 w-full max-w-62.5 overflow-hidden rounded-md border border-white/80 bg-white/95 shadow-lg shadow-sky-900/10">
+      <div className="relative z-1 w-full max-w-62.5 overflow-hidden rounded-md border border-white/80 bg-white/95 shadow-lg shadow-black/5">
         <div className="flex items-center gap-1.5 border-b bg-gray-50/80 px-3 py-2">
           <span className="size-2 rounded-full bg-[#ff5f57]" />
           <span className="size-2 rounded-full bg-[#febc2e]" />
@@ -122,7 +122,7 @@ function CreateSiteScene() {
 function InstallScene() {
   return (
     <>
-      <div className="relative z-1 w-full max-w-62.5 overflow-hidden rounded-md bg-[#1f2330] shadow-lg shadow-orange-900/20 ring-1 ring-black/20">
+      <div className="relative z-1 w-full max-w-62.5 overflow-hidden rounded-md bg-[#1f2330] shadow-lg shadow-black/15 ring-1 ring-black/20">
         <div className="flex items-center justify-between border-b border-white/5 px-3 py-2">
           <div className="flex items-center gap-1.5">
             <span className="size-2 rounded-full bg-white/15" />
@@ -175,7 +175,7 @@ function EngageScene() {
         {engageComments.map((comment) => (
           <div
             key={comment.text}
-            className="setup-pop flex items-center gap-2 rounded-md bg-white/95 p-2 shadow-md shadow-emerald-900/10 ring-1 ring-black/5"
+            className="setup-pop flex items-center gap-2 rounded-md bg-white/95 p-2 shadow-md shadow-black/5 ring-1 ring-black/5"
             style={{ animationDelay: comment.delay }}
           >
             <img
