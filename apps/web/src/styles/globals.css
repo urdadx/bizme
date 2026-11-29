@@ -203,11 +203,11 @@ body:has(.bizme-widget.dark) {
 /* Step backgrounds: soft pastel gradients */
 .setup-scene-pink {
   background:
-    radial-gradient(55% 65% at 88% 8%, #ffc4e1 0%, transparent 70%),
-    radial-gradient(50% 60% at 8% 18%, #fbb8cf 0%, transparent 72%),
-    radial-gradient(60% 55% at 55% 55%, #fde1ee 0%, transparent 75%),
-    radial-gradient(45% 50% at 18% 95%, #ffdccb 0%, transparent 70%),
-    linear-gradient(160deg, #fbd0e2 0%, #f8eef4 70%, #f4f4f5 100%);
+    radial-gradient(60% 70% at 90% 5%, #ff8fc8 0%, transparent 72%),
+    radial-gradient(55% 65% at 5% 15%, #ffa3c4 0%, transparent 75%),
+    radial-gradient(65% 60% at 55% 55%, #ffc7e0 0%, transparent 78%),
+    radial-gradient(50% 55% at 15% 100%, #ffc2a8 0%, transparent 72%),
+    linear-gradient(160deg, #ffb3d4 0%, #fde3ef 75%, #fbeef4 100%);
 }
 
 .setup-type-url {
@@ -266,21 +266,21 @@ body:has(.bizme-widget.dark) {
 
 .setup-scene-aqua {
   background:
-    radial-gradient(55% 60% at 12% 10%, #9fe8e4 0%, transparent 70%),
-    radial-gradient(50% 55% at 90% 20%, #bfe9f7 0%, transparent 72%),
-    radial-gradient(60% 55% at 50% 60%, #d6f3f4 0%, transparent 75%),
-    radial-gradient(45% 50% at 85% 95%, #cdf3ef 0%, transparent 70%),
-    linear-gradient(160deg, #b7ece9 0%, #eaf6f8 70%, #f4f4f5 100%);
+    radial-gradient(60% 65% at 10% 5%, #5fe0da 0%, transparent 72%),
+    radial-gradient(55% 60% at 92% 15%, #8fd8f7 0%, transparent 75%),
+    radial-gradient(65% 60% at 50% 60%, #b5eef0 0%, transparent 78%),
+    radial-gradient(50% 55% at 88% 100%, #9ff0e2 0%, transparent 72%),
+    linear-gradient(160deg, #8ee6e2 0%, #d9f5f6 75%, #ecf9fa 100%);
 }
 
 /* Step 3: comments popping in and hearts floating up */
 .setup-scene-mint {
   background:
-    radial-gradient(55% 60% at 85% 8%, #a8f0cf 0%, transparent 70%),
-    radial-gradient(50% 55% at 10% 22%, #c6f5dc 0%, transparent 72%),
-    radial-gradient(60% 55% at 55% 60%, #dff7ec 0%, transparent 75%),
-    radial-gradient(45% 50% at 15% 95%, #cdeffa 0%, transparent 70%),
-    linear-gradient(160deg, #b9f0d6 0%, #edf8f2 70%, #f4f4f5 100%);
+    radial-gradient(60% 65% at 88% 5%, #6ee8b0 0%, transparent 72%),
+    radial-gradient(55% 60% at 8% 18%, #96f0c2 0%, transparent 75%),
+    radial-gradient(65% 60% at 55% 60%, #c3f5dc 0%, transparent 78%),
+    radial-gradient(50% 55% at 12% 100%, #9fe6f5 0%, transparent 72%),
+    linear-gradient(160deg, #94ecc6 0%, #dcf7ea 75%, #eefaf4 100%);
 }
 
 .setup-pop {
